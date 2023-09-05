@@ -20,15 +20,6 @@ event = {
 that's the hard-coded event dictionary that will be sent through the socket connection.
 ##
 ```python
-def send(msg):
-    sockets.send(client, msg)
-    recv_msg = sockets.recv(client)
-    print(recv_msg)
-```
-the `send` function uses the other `send` function in the `sockets.py` file to send a message to the system's socket server and then waits to receive and print the returned message.
-> **NOTE:** this function is not in use currently.
-##
-```python
 while True:
     sockets.send(client, json.dumps(event))
     time.sleep(1)
