@@ -11,7 +11,7 @@ HEADER = 64
 the header constant, it's used to define the length of the socket messages in bytes.
 ##
 ```python
-PORT= 5050
+PORT = 5050
 ```
 the port constant, it's used to define the port number for the socket server.
 ##
