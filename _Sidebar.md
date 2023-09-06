@@ -4,5 +4,5 @@
 |🏠 | [Home](./Home)|
 |🖥  | [The Socket Server](./The-Socket-Server)|
 |⚒ | [The Connections Handler](./The-Connections-Handler)|
-|📤 | [The Client](./The-Client)|
+|📤 | [The Test Server](./The-Client)|
 |⚙ | [How to Run The System](./How-to-Run-The-System)|
