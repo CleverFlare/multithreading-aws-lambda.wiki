@@ -3,6 +3,6 @@
 |:---:|---------|
 |🏠 | [Home](./Home)|
 |🖥  | [The Socket Server](./The-Socket-Server)|
-|📤 | [The Client](./The-Client)|
 |⚒ | [The Connections Handler](./The-Connections-Handler)|
+|📤 | [The Client](./The-Client)|
 |⚙ | [How to Run The System](./How-to-Run-The-System)|
