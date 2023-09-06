@@ -1,4 +1,4 @@
-# The Mock Server
+# The Mock Client
 the `client.py` file is a testing server that streams a dummy event data with an interval of 1 second for each, this dummy event is not auto-generated, but rather hard-coded for testing purposes;\
 in this page I'll walk you through the file and what it does.
 ##
