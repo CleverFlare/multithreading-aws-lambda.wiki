@@ -23,7 +23,7 @@ def start():
 ```
 the `start` function is responsible for running the server, it uses the `listen` method from the socket module to start listening for connections and then prints a message saying that the server is listening for new connections,\
 then it starts an infinite loop to accept an indefinite amount of connections, the `accept` method here blocks the loop until a client attempts to connect,\
-it returns the connection object and the address of the client that is trying to connect, we store them in the variables `conn` and `addr`, then we create a thread and pass it the `handle_client` method, which we'll address later in the [Connections Handler](./Connections-Handler) page, and takes a tuple of the connection object and the address of the client, and then we start the thread using the `start` method,\
+it returns the connection object and the address of the client that is trying to connect, we store them in the variables `conn` and `addr`, then we create a thread and pass it the `handle_client` method, which we'll address later in the [Connections Handler](./Connections-Handler) page, and takes a tuple of the connection object and the address of the client as input parameters, and then we start the thread using the `start` method,\
 after that we print the currently running threads to indicate the current amount of connections, we use `active_count` method for that which will give us all the currently running threads including the main thread, which is why we are subtracting whatever the returned value with 1.
 ##
 ```python
