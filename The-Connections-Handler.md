@@ -47,4 +47,4 @@ the `handle_client` function is the one we've passed to the thread earlier in [t
 1. once we pop out all the event objects, the loop breaks.
 1. after the connection ends, we invoke the `close` method on the `conn` object to close the connection.
 
-and that's it, this is how the clients handler work.
+and that's it, this is how the clients handler works.
