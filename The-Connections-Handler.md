@@ -39,7 +39,7 @@ the `handle_client` function is the one we've passed to the thread earlier in [t
 1. starts a while loop that runs until the `connected` variable equals to false.
 1. in the while loop it defines the `msg` variable which utilizes the `recv` method located in the `sockets.py` to receive messages from the client.
 1. if the message equals to `DISCONNECT_MESSAGE` constant located in `globals.py`, the `connection` variable equals to false, and thus breaks the loop.
-1. if it's not a disconnect message, the function defines the `recv_json` variable, which convert the JSON object received from the client to python's built-in data structures such as lists and dictionaries.
+1. if it's not a disconnect message, the function defines the `recv_json` variable, which will store the JSON object received from the client after it's been converted to python's built-in data structures such as lists and dictionaries.
 1. and the it puts the JSON object in the Queue.
 1. notice that we're using the try...except block here to check if the client sends a message that is not a valid JSON object, if so, we send back a message tell it that the message is not a valid JSON.
 1. now we loop through the queue until it gets empty, in each iteration we pop the first event object in the queue and store it in the `queued_msg` variable.
