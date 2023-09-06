@@ -30,4 +30,4 @@ and then we run the testing client using the following command:\
 python client.py
 ```
 
-and that's it! now you have the system running on your local machine, I hope this documentation was sufficiently detailed and easy to understand.
+and that's it! now you have the system running on your local machine, I hope this documentation was sufficiently detailed and easy to understand, if it happened that you noticed something wrong in the documentation or the project, don't hesitate to create an issue on this repository and I'll look into it as soon as possible.
