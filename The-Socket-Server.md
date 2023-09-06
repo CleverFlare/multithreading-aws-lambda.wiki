@@ -1,5 +1,5 @@
 # The System's Socket Server
-This is the main file which will run our system's socket server, let's take a look at how we set it up.
+`server.py`, this is the main file which will run our system's socket server, let's take a look at how we set it up.
 ##
 ```python
 server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
