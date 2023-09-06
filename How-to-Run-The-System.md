@@ -25,7 +25,7 @@ first we run the server using the following command:
 ```
 python server.py
 ```
-and then we run the testing client using the following command:\
+and then we run the testing client using the following command:
 ```
 python client.py
 ```
